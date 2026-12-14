@@ -12,6 +12,7 @@ A flashcard app: decks of cards, studied with Leitner boxes.
   - There are 5 boxes. New cards start in box 1.
   - A correct answer moves the card up one box. A wrong answer sends it back to box 1.
   - Boxes 1 to 5 come due after 1, 2, 4, 8 and 16 days. New cards are due immediately.
+- A polished, consistent visual design across every screen.
 - Single user, no login. Anyone with the deployed URL can edit the decks.
 
 ## Constraints
@@ -22,7 +23,10 @@ A flashcard app: decks of cards, studied with Leitner boxes.
 
 ## Tickets
 
-1. Create and list decks
-2. Manage cards
-3. Study mode
-4. Finish up
+1. Create and list decks (done)
+2. Open a deck and add cards
+3. Edit and delete cards
+4. Study due cards
+5. Rename and delete decks
+6. Polished UI
+7. Deploy to Vercel
