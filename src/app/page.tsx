@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { connection } from "next/server";
 import { listDecks } from "@/lib/decks/service";
 import { supabaseDeckStore } from "@/lib/decks/supabase-store";
@@ -19,8 +20,13 @@ export default async function HomePage() {
         {result.ok && result.decks.length > 0 && (
           <ul className="divide-y divide-stone-200 rounded-md border border-stone-200 bg-white">
             {result.decks.map((deck) => (
-              <li key={deck.id} className="px-4 py-3 break-words">
-                {deck.name}
+              <li key={deck.id}>
+                <Link
+                  href={`/decks/${deck.id}`}
+                  className="block px-4 py-3 break-words hover:bg-stone-100"
+                >
+                  {deck.name}
+                </Link>
               </li>
             ))}
           </ul>

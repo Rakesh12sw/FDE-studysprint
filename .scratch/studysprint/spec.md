@@ -24,7 +24,7 @@ A flashcard app: decks of cards, studied with Leitner boxes.
 ## Tickets
 
 1. Create and list decks (done)
-2. Open a deck and add cards
+2. Open a deck and add cards (done)
 3. Edit and delete cards
 4. Study due cards
 5. Rename and delete decks
